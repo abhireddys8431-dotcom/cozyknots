@@ -1,0 +1,59 @@
+{
+  "nav": {
+    "shop": "Shop",
+    "about": "About",
+    "contact": "Contact",
+    "customOrder": "Custom Order",
+    "admin": "Admin Dashboard",
+    "searchPlaceholder": "Search crochet creations..."
+  },
+  "hero": {
+    "headline": "Handmade With Love, Made For You",
+    "subtext": "Cozy, warm, and intricately crafted crochet pieces designed to bring comfort and handmade elegance into your everyday life.",
+    "ctaShop": "Shop Collection",
+    "ctaCustom": "Request Custom Design"
+  },
+  "categories": {
+    "all": "All Items",
+    "bags": "Bags",
+    "blankets": "Blankets",
+    "toys": "Toys",
+    "homeDecor": "Home Decor",
+    "accessories": "Accessories"
+  },
+  "sections": {
+    "featured": "Featured Cozy Knots",
+    "bestsellers": "Our Best Sellers",
+    "newArrivals": "New Arrivals",
+    "aboutHeading": "Our Story & Craft",
+    "testimonials": "Love From Our Customers",
+    "instagram": "Follow Us on Instagram",
+    "newsletter": "Join the CozyKnots Family"
+  },
+  "newsletter": {
+    "subtext": "Subscribe to receive updates on new drops, secret discount codes, and crochet tutorials.",
+    "placeholder": "Enter your email address",
+    "cta": "Subscribe",
+    "success": "Welcome! You've subscribed successfully.",
+    "error": "Failed to subscribe. Please try again."
+  },
+  "cart": {
+    "title": "Your Cozy Cart",
+    "empty": "Your cart is currently empty.",
+    "checkout": "Proceed to Checkout",
+    "subtotal": "Subtotal",
+    "discount": "Discount",
+    "shipping": "Shipping",
+    "total": "Total",
+    "saveForLater": "Save for later",
+    "couponPlaceholder": "Coupon code",
+    "couponApply": "Apply",
+    "remove": "Remove"
+  },
+  "currency": {
+    "usd": "USD ($)",
+    "eur": "EUR (€)",
+    "gbp": "GBP (£)",
+    "inr": "INR (₹)"
+  }
+}

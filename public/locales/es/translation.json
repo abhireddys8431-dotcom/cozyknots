@@ -1,0 +1,59 @@
+{
+  "nav": {
+    "shop": "Tienda",
+    "about": "Nosotros",
+    "contact": "Contacto",
+    "customOrder": "Pedido Personalizado",
+    "admin": "Panel de Admin",
+    "searchPlaceholder": "Buscar creaciones tejidas..."
+  },
+  "hero": {
+    "headline": "Hecho Con Amor, Creado Para Ti",
+    "subtext": "Piezas de crochet acogedoras, cálidas e intrincadamente diseñadas para aportar comodidad y elegancia hecha a mano a tu vida diaria.",
+    "ctaShop": "Comprar Colección",
+    "ctaCustom": "Diseño Personalizado"
+  },
+  "categories": {
+    "all": "Todos",
+    "bags": "Bolsos",
+    "blankets": "Mantas",
+    "toys": "Juguetes",
+    "homeDecor": "Decoración",
+    "accessories": "Accesorios"
+  },
+  "sections": {
+    "featured": "Destacados Cozy Knots",
+    "bestsellers": "Nuestros Más Vendidos",
+    "newArrivals": "Novedades",
+    "aboutHeading": "Nuestra Historia y Oficio",
+    "testimonials": "Amor de Nuestros Clientes",
+    "instagram": "Síguenos en Instagram",
+    "newsletter": "Únete a la Familia CozyKnots"
+  },
+  "newsletter": {
+    "subtext": "Suscríbete para recibir actualizaciones sobre nuevos lanzamientos, códigos de descuento secretos y tutoriales de crochet.",
+    "placeholder": "Introduce tu correo electrónico",
+    "cta": "Suscribirse",
+    "success": "¡Bienvenido! Te has suscrito correctamente.",
+    "error": "Error al suscribirse. Por favor, inténtalo de nuevo."
+  },
+  "cart": {
+    "title": "Tu Carrito Acogedor",
+    "empty": "Tu carrito está vacío.",
+    "checkout": "Proceder al Pago",
+    "subtotal": "Subtotal",
+    "discount": "Descuento",
+    "shipping": "Envío",
+    "total": "Total",
+    "saveForLater": "Guardar para después",
+    "couponPlaceholder": "Código de cupón",
+    "couponApply": "Aplicar",
+    "remove": "Eliminar"
+  },
+  "currency": {
+    "usd": "USD ($)",
+    "eur": "EUR (€)",
+    "gbp": "GBP (£)",
+    "inr": "INR (₹)"
+  }
+}

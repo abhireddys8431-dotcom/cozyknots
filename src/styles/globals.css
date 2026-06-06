@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-cream text-charcoal font-sans antialiased selection:bg-blush transition-colors duration-300;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-serif text-brown font-semibold tracking-wide;
+  }
+}
+
+/* Custom scrollbar matching custom design system */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FAF7F2; /* cream */
+}
+
+::-webkit-scrollbar-thumb {
+  background: #E2D5C3; /* beige */
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #A68B6F; /* brown-soft */
+}
+
+/* Dark mode custom background and text settings */
+.dark body {
+  @apply bg-darkBg text-darkText;
+}
+
+.dark h1, .dark h2, .dark h3, .dark h4, .dark h5, .dark h6 {
+  @apply text-ivory;
+}
+
+.dark ::-webkit-scrollbar-track {
+  background: #1C1612; /* darkBg */
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #251E18; /* darkSurface */
+}
